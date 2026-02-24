@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Profesional</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card custom-card shadow-lg">
+                    <div class="card-header py-3 text-center">
+                        <h2 class="text-white mb-0"><i class="bi bi-cpu"></i> Panel de Registro</h2>
+                    </div>
+                    <div class="card-body p-4 bg-white">
+                        <form action="procesar.php" method="POST" enctype="multipart/form-data">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label"><i class="bi bi-person-badge"></i> Nombre</label>
+                                    <input type="text" name="nombre" class="form-control" placeholder="Ej. Juan Pérez" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label"><i class="bi bi-shield-lock"></i> Contraseña</label>
+                                    <input type="password" name="pass" class="form-control">
+                                </div>
+
+                                <div class="col-md-8">
+                                    <label class="form-label"><i class="bi bi-envelope-at"></i> Correo Electrónico</label>
+                                    <input type="email" name="email" class="form-control">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label"><i class="bi bi-123"></i> Edad</label>
+                                    <input type="number" name="edad" class="form-control" min="1" max="120">
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label class="form-label"><i class="bi bi-calendar-event"></i> Nacimiento</label>
+                                    <input type="date" name="fecha" class="form-control">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label"><i class="bi bi-palette"></i> Color</label>
+                                    <input type="color" name="color" class="form-control form-control-color w-100">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label"><i class="bi bi-reception-4"></i> Rango</label>
+                                    <input type="range" name="rango" class="form-range" min="0" max="100">
+                                </div>
+
+                                <div class="col-md-6 border-end">
+                                    <label class="form-label d-block"><i class="bi bi-check2-circle"></i> Preferencias</label>
+                                    <div class="form-check">
+                                        <input type="checkbox" name="noticias" value="Si" class="form-check-input">
+                                        <label class="form-check-label">Recibir noticias</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label d-block"><i class="bi bi-people"></i> Modalidad</label>
+                                    <div class="form-check form-check-inline">
+                                        <input type="radio" name="modalidad" value="Remoto" class="form-check-input">
+                                        <label class="form-check-label">Remoto</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input type="radio" name="modalidad" value="Presencial" class="form-check-input">
+                                        <label class="form-check-label">Presencial</label>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label"><i class="bi bi-cloud-arrow-up"></i> Documento</label>
+                                    <input type="file" name="archivo" class="form-control">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label"><i class="bi bi-pencil-square"></i> Biografía</label>
+                                    <textarea name="bio" class="form-control" rows="3"></textarea>
+                                </div>
+
+                                <div class="col-12 pt-3">
+                                    <button type="submit" class="btn btn-primary w-100 py-2 fw-bold shadow-sm">
+                                        <i class="bi bi-rocket-takeoff"></i> ENVIAR DATOS
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
